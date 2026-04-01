@@ -1,0 +1,16 @@
+@if(state.selectedBoxId$ | async; as selectedBox) {
+<h3>Options</h3>
+<div class="option-selector">
+  @for(option of state.options; track option) {
+  <button
+    (click)="select(option)"
+    [class.selected]="
+      state.selections$ | async | isSelected : selectedBox : option?.key
+    "
+  >
+    {{ option.key + ' ' + option.value }}
+  </button>
+
+  }
+</div>
+}

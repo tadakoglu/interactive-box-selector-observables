@@ -1,0 +1,5 @@
+<div class="box-container">
+  @for (box of state.boxes$ | async; track box) {
+  <app-box [id]="box"></app-box>
+  }
+</div>

@@ -1,0 +1,31 @@
+/* Actions buttons */
+.actions {
+  margin-top: 20px;
+
+  /* Clear All button */
+  button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #f44336, #ff7961); /* kırmızı degrade */
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 6px 15px rgba(244, 67, 54, 0.5);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  }
+
+  /* Hover effects */
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(244, 67, 54, 0.7);
+    background: linear-gradient(135deg, #ff1744, #ff5252);
+  }
+
+  /* Active (when clicked) effect */
+  button:active {
+    transform: scale(0.97);
+    box-shadow: 0 4px 12px rgba(244, 67, 54, 0.6);
+  }
+}

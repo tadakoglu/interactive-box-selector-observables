@@ -1,0 +1,58 @@
+/* Box styles */
+.box {
+  width: 80px;
+  height: 80px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 6px;
+  transition: transform 0.2s;
+  .box-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: space-between;
+    .box-value {
+      background-color: rgba(0, 17, 173, 0.821);
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+      color: white;
+      font-weight: bold;
+    }
+  }
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
+
+/* Selected box styles */
+.selected-box {
+  background-color: rgba(76, 175, 79, 0.108);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.5);
+  transform: scale(1.08);
+  border: 1px solid #4caf50;
+}
+
+.has-selection {
+  background-color: rgba(76, 175, 80, 0.15);
+  border: 1px solid #4caf50;
+}
+
+/* Options container styles */
+.options {
+  margin-top: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1); /* yarı saydam */
+  backdrop-filter: blur(10px); /* blur efekti */
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
